@@ -1,0 +1,13 @@
+{
+  "libs/sherpa-onnx-static-link-onnxruntime-2.0.4.aar": "0a8a733aeec4da28f0a22375606ee1c7d8b9c7125babd707a9a0d4e3a3975087",
+  "src/main/assets/tts/date.fst": "eb8aa079ae3cb81d8f4404992f39d61a0cb990947512b5b8d1e54d1f6980e718",
+  "src/main/assets/tts/fast/lexicon.txt": "ab2e61d357551e7b24ddd965d924aca784c20165ff58c150794e539c6b5e9e35",
+  "src/main/assets/tts/fast/model.onnx": "5511d651b7840c0a93a6bbfd4afd070a2c7f39ca1ec3ff2ecd73191519bbb852",
+  "src/main/assets/tts/fast/speakers.txt": "50a825fc9a89172eee04a4d68869d933d0eca0d847f3b6fcffff9514cc72442d",
+  "src/main/assets/tts/fast/tokens.txt": "50b45a7b7de1752fd3c7b4755661c285f1547f59186eca2281089a81307ad953",
+  "src/main/assets/tts/lexicon.txt": "7236884b02435ac5d10cf69b4be40a61b45aa676b5300f0e412f185748fee528",
+  "src/main/assets/tts/model.int8.onnx": "f085f5079e05f039b800aeb542f5253c26a303211b0c6465d0d9387977855a63",
+  "src/main/assets/tts/number.fst": "743f402181fcfebf76cc2f0546b71fa26476e626fbe4e460fb7b4c3a7a8bd5bd",
+  "src/main/assets/tts/phone.fst": "1ac2b6fa56b1442320c4de7db08353bab8963a2b57f365eebcdd3a2d3562f8d7",
+  "src/main/assets/tts/tokens.txt": "d18664a7e12bd7ea1022ddaf951e534e136815016c5a809d6b64156bffb4369d"
+}

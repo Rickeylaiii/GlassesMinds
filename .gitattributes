@@ -1,0 +1,4 @@
+android-native/gradlew text eol=lf
+android-native/gradlew.bat text eol=crlf
+android-native/gradle/wrapper/*.jar binary
+android-native/**/*.png binary

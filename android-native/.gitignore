@@ -1,0 +1,21 @@
+.gradle/
+.kotlin/
+.idea/
+local.properties
+build/
+captures/
+*.iml
+*.log
+*.apk
+*.aab
+*.wav
+*.pcm
+*.mp4
+# Reproducible downloads from prepare_tts.py
+/.tts-*/
+/app/libs/sherpa-onnx-*.aar
+/app/src/main/assets/tts/*.onnx
+/app/src/main/assets/tts/*.fst
+/app/src/main/assets/tts/lexicon.txt
+/app/src/main/assets/tts/tokens.txt
+/app/src/main/assets/tts/fast/

@@ -1,0 +1,18 @@
+menu "GlassesMinds"
+    choice GLASSES_CODEC
+        prompt "BLE audio codec"
+        default GLASSES_CODEC_PCM
+        config GLASSES_CODEC_PCM
+            bool "PCM signed 16-bit little endian, 8 kHz (codec ID 1)"
+        config GLASSES_CODEC_MULAW
+            bool "G.711 mu-law, 8 kHz (codec ID 11)"
+    endchoice
+    config GLASSES_AUDIO_GAIN
+        int "Microphone gain multiplier"
+        range 1 16
+        default 4
+    config GLASSES_CAMERA_JPEG_QUALITY
+        int "JPEG quality (lower means higher quality)"
+        range 0 63
+        default 10
+endmenu

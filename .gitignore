@@ -3,6 +3,12 @@ build
 dist
 .expo
 .env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pem
 .vscode
 .env.template
 sources/keys.ts

@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <instrumentation android:name="com.glassesminds.app.AssistantDeviceCheck" android:targetPackage="com.glassesminds.app" />
+    <instrumentation android:name="com.glassesminds.app.VideoDeviceCheck" android:targetPackage="com.glassesminds.app" />
+    <instrumentation android:name="com.glassesminds.app.AudioDeviceCheck" android:targetPackage="com.glassesminds.app" />
+    <instrumentation android:name="com.glassesminds.app.AmapDeviceCheck" android:targetPackage="com.glassesminds.app" />
+</manifest>
